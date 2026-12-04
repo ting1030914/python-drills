@@ -13,3 +13,5 @@ group = 3
 team = "守護小隊"
 members = 4
 # TODO：印出「第 3 組：守護小隊」和「組員 4 人」
+print("第", group ,"組：",team)
+print("組員", members ,"人")

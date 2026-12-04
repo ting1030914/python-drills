@@ -17,3 +17,6 @@ impact_g = 2.5
 # TODO 1：samples = ?
 # TODO 2：numbers = ?
 # TODO 3：換算 m/s²，用 round(數字, 1) 取一位小數
+print(seconds,"秒共讀",seconds*HZ,"次")
+print("共",seconds*seconds*HZ,"個數字")
+print(impact_g,"g=",impact_g*9.8,"m/s2")

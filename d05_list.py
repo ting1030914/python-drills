@@ -13,3 +13,7 @@
 
 readings = [1.0, 1.0, 0.9, 0.4, 0.3, 3.8, 2.1, 1.1, 1.0]
 # TODO：用 readings[0]、readings[-1]、len、max、min
+print("第一筆",readings[0],",最後一筆",readings[-1])
+count=len(readings)
+print("共",count,"筆")
+print("最大",max(readings),",最小",min(readings))

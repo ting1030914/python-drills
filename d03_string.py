@@ -14,3 +14,7 @@ state = "跌倒"
 beep = "嗶"
 # TODO 1：msg = "警報：偵測到" + ...
 # TODO 2：印出 msg 和它的長度
+msg="警報：偵測到"+state+"!"+beep*3
+count=len(msg)
+print("警報：偵測到"+state+"!"+beep*3)
+print("訊息長度：",count)
